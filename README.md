@@ -22,4 +22,5 @@ Whenever the AI is thinking a response, the game gets frozen because im not usin
 There are other facial expressions for the lawyer but I didnt have time to implement them.
 
 <img width="1906" height="1078" alt="introduction" src="https://github.com/user-attachments/assets/71568cd4-c753-4575-8282-f965540b5eab" />
-<img width="1665" height="945" alt="rejected" src="https://github.com/user-attachments/assets/0b98ac96-56bb-46c0-b7bf-5564e802ed2a" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cf6c2015-9b21-4ecf-b3b4-e2aae1f422d0" />
+
