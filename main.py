@@ -250,8 +250,10 @@ while True:
     #basic hud
     econText = buttonFont.render(f"Economy: {economy}/100", True, (255, 255, 255))
     climateText = buttonFont.render(f"Climate: {climate}/100", True, (255, 255, 255))
+    hintText = buttonFont.render(f'Hint: {testLawyer.weakness}', True, (255,255,255))
     screen.blit(econText, (20, 20))
     screen.blit(climateText, (20, 55))
+    screen.blit(hintText, (20, 90))
 
     stamp.draw(screen, imgrect.center, dt)
 
