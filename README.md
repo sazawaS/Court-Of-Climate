@@ -1,5 +1,5 @@
 # Court-Of-Climate
-**Team Name: 67 Team**
+**Team Name: Hollow Void**
 
 Welcome to Court Of Climate! In this fun and interactive game you play as a judge who decides if corporations get to start their shady businesses in your city! 
 
